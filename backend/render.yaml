@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: ai-job-copilot-backend
+    env: node
+    region: singapore
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: PORT
+        value: 3001
+      - key: SUPABASE_URL
+        value: https://ivxpqpsyqswtossyixxo.supabase.co
+      - key: QWEN_API_BASE_URL
+        value: https://dashscope-intl.aliyuncs.com/compatible-mode/v1
+      # Add these in Render dashboard:
+      # - key: SUPABASE_ANON_KEY
+      # - key: SUPABASE_SERVICE_ROLE_KEY  
+      # - key: QWEN_API_KEY
